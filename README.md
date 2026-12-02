@@ -1,14 +1,14 @@
-### Hi there I'm Ibrahim👋
+### Hi there, I'm Ibrahim👋
 
 <p>
-  I am a <em><b> Software Engineer | Web Developer</b></em> from Nigeria and a mechatronics engineering undergradute at <b> Ahmadu Ballo University Zaria</b>
+  I am a <em><b> Software Engineer | Full Web Developer</b></em> from Nigeria and a computer science graduate at <b> Ahmadu Bello University Zaria</b>
 <p>
   
  <p>
-  I am a currently available for either <em><b>Remote or Part-time Software Engineering Job</b> </em> or <b>Wordpress design | maintanance</b> 
+  I am a currently available for either <em><b>Remote or Part-time Software Engineering Job</b> </em>
 <p>
 
-  ### Github Stats
+  ### GitHub Stats
   
 <!-- ![GitHub stats](https://github-readme-stats.vercel.app/api?username=folorunsho-tech&show_icons=true&count_private=true&include_all_commits=true&title_color=f8333c&icon_color=f8333c)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=folorunsho-tech&layout=compact&custom_title=Tech%20I%20use&title_color=f8333c&card_width=445) -->
